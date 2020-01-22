@@ -1,0 +1,9 @@
+Para los usuarios linux:
+1. en la consola ejecutar el script dependenciesSetup.sh, esto nos instalará todos los paquetes que necesitaremos para levantar el proyecto.
+2. una vez que se termine de instalar todo ejecutan el comando 'lerna bootstrap' para instalar todas las dependencias de node.
+3. y por ultimo un ./start para levantar al comandante
+
+Para los usuarios windows:
+1. situarse en la carpeta packages/website
+2. ejecutar 'yarn i'
+3. ejecutar 'yarn start'
