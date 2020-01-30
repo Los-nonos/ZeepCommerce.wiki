@@ -6,6 +6,6 @@ Para los usuarios linux:
 
 Para los usuarios windows:
 1. situarse en la carpeta packages/website
-2. ejecutar 'yarn i'
+2. ejecutar 'yarn install'
 3. ejecutar 'yarn start'
 ADVERTENCIA, esto solo levantará una parte del sitio, la api no funcionará por lo que puede haber errores cuando se solicitan datos
