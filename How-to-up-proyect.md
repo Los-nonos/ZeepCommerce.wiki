@@ -1,8 +1,8 @@
 Para los usuarios linux:
-1. en la consola ejecutar el script dependenciesSetup.sh, esto nos instalará todos los paquetes que necesitaremos para levantar el proyecto.
-2. una vez que se termine de instalar todo ejecutan el comando 'lerna bootstrap' para instalar todas las dependencias de node.
-3. ejecutar el comando cp .env.example .env
-4. y por ultimo un ./start para levantar al comandante
+1. En la consola ejecutar el script **sh dependenciesSetup.sh**, esto nos instalará todos los paquetes que necesitaremos para levantar el proyecto.
+2. Una vez que se termine de instalar todo ejecutan el comando **lerna bootstrap** para instalar todas las dependencias de node.
+3. Ejecutar el comando **cp .env.example .env**
+4. Por ultimo un **./start** para levantar al comandante junto a los containers de docker.
 
 Para los usuarios windows:
 1. situarse en la carpeta packages/website
