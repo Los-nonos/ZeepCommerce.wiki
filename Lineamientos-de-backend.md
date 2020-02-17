@@ -30,6 +30,6 @@ Debe corresponder los siguientes checks:
 # Presenters
 * La base debería ser:
 `{ result: data }`
- Por ejemplo, en login es `result: { user, token }`, pero en un endpoint con paginación debería ser `result: { items[], page, itemsCount }`
+ Por ejemplo, en login es `result: { user, token }`, pero en un endpoint con paginación debería ser `result: { items: [], page, itemsCount }`
 # Errores
 A implementar
