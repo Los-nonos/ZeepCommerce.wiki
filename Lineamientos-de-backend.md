@@ -1,5 +1,5 @@
 # Base
-* Implementaciones concretas a menos que sean librerías
+* Implementaciones de interfaces en clases concretas
 * Nombres identificativos
 
 ## Actions
