@@ -34,7 +34,7 @@ Debe corresponder los siguientes checks:
 # Errores
 A implementar
 
-#Nombres de funciones y clases
+# Nombres de funciones y clases
 ## funciones
 * Los nombres de las funciones para los actions y handlers debería ser 'execute' con los parametros validos en cada caso, ejemplo: 
   execute(req: Request, res: Response): Promise<void>; o execute(command: CreateUserCommand): Promise<User>;
